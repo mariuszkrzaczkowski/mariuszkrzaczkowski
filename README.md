@@ -12,14 +12,14 @@
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=mariuszkrzaczkowski.repoName" alt="Visitor" />
   <img src="https://img.shields.io/github/followers/mariuszkrzaczkowski?label=Followers&style=flat&color=0F2027" alt="Followers" />
-  <img src="https://img.shields.io/badge/Experience-15%2B%20years-0F2027?style=flat" alt="Experience" />
+  <img src="https://img.shields.io/badge/Experience-16%2B%20years-0F2027?style=flat" alt="Experience" />
 </p>
 
 ---
 
 ## 👋 Who I am
 
-I'm **Mariusz Krzaczkowski** — **Solutions Architect & Senior IT Engineer at [YetiForce](https://github.com/YetiForceCompany)**, an open-source enterprise CRM/ERP used by companies across multiple markets. For **15+ years** I've been building, scaling, and securing complex software systems end-to-end.
+I'm **Mariusz Krzaczkowski** — **Solutions Architect & Senior IT Engineer at [YetiForce](https://github.com/YetiForceCompany)**, an open-source enterprise CRM/ERP used by companies across multiple markets. For **16+ years** I've been building, scaling, and securing complex software systems end-to-end.
 
 I'm a **full-scope engineer**: I think it's normal to design a multi-tenant data model on Monday, debug a low-level PHP extension on Tuesday, harden a Linux server on Wednesday, ship a CI/CD pipeline on Thursday, and review a vulnerability report on Friday.
 
